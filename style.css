@@ -1,0 +1,670 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#030712;
+color:white;
+overflow-x:hidden;
+}
+
+#website{
+display:none;
+}
+
+#stars{
+position:fixed;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at 20% 20%,white 1px,transparent 1px),
+radial-gradient(circle at 80% 40%,white 1px,transparent 1px),
+radial-gradient(circle at 60% 80%,white 1px,transparent 1px),
+radial-gradient(circle at 30% 70%,white 1px,transparent 1px);
+background-size:180px 180px;
+animation:starsMove 80s linear infinite;
+opacity:.35;
+z-index:-2;
+}
+
+@keyframes starsMove{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(600px);
+
+}
+
+}
+
+#passwordPage{
+
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+
+background:
+linear-gradient(180deg,#000814,#001d3d,#003566);
+
+}
+
+.glass{
+
+width:420px;
+
+max-width:90%;
+
+padding:40px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+border-radius:25px;
+
+text-align:center;
+
+box-shadow:0 0 40px rgba(0,0,0,.5);
+
+animation:fadeUp 1s;
+
+}
+
+.glass h1{
+
+font-size:48px;
+
+color:#7dd3fc;
+
+margin:15px 0;
+
+}
+
+.glass h2{
+
+margin-bottom:30px;
+
+}
+
+input{
+
+width:100%;
+
+padding:16px;
+
+border:none;
+
+border-radius:15px;
+
+font-size:18px;
+
+margin-top:20px;
+
+margin-bottom:20px;
+
+text-align:center;
+
+outline:none;
+
+}
+
+button{
+
+padding:15px 40px;
+
+border:none;
+
+border-radius:16px;
+
+background:#38bdf8;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+background:#0ea5e9;
+
+transform:translateY(-3px);
+
+box-shadow:0 10px 25px rgba(56,189,248,.35);
+
+}
+
+#wrong{
+
+margin-top:20px;
+
+color:#ff8b8b;
+
+font-weight:600;
+
+min-height:24px;
+
+}
+
+.hint{
+
+margin-top:20px;
+
+opacity:.8;
+
+font-size:15px;
+
+}
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:40px;
+
+}
+
+.hero h1{
+
+font-size:75px;
+
+color:#7dd3fc;
+
+}
+
+.hero h2{
+
+font-size:40px;
+
+margin:20px 0;
+
+}
+
+.hero p{
+
+font-size:22px;
+
+line-height:1.8;
+
+max-width:700px;
+
+min-height:180px;
+
+margin-bottom:40px;
+
+}
+
+.page{
+
+min-height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+padding:60px 20px;
+
+text-align:center;
+
+}
+
+.page h1{
+
+font-size:55px;
+
+margin-bottom:40px;
+
+color:#7dd3fc;
+
+}
+
+.page p{
+
+font-size:22px;
+
+line-height:2;
+
+max-width:750px;
+
+margin-bottom:35px;
+
+}
+
+.page img{
+
+width:300px;
+
+border-radius:25px;
+
+margin-bottom:30px;
+
+box-shadow:0 20px 40px rgba(0,0,0,.45);
+
+transition:.4s;
+
+}
+
+.page img:hover{
+
+transform:scale(1.05);
+
+}
+
+/* ===========================
+   SCRAPBOOK
+=========================== */
+
+.photos{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:35px;
+
+width:90%;
+
+max-width:1200px;
+
+margin-bottom:50px;
+
+}
+
+.photo{
+
+background:white;
+
+padding:18px;
+
+border-radius:10px;
+
+box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+transform:rotate(-3deg);
+
+transition:.4s;
+
+color:#111827;
+
+}
+
+.photo:nth-child(even){
+
+transform:rotate(3deg);
+
+}
+
+.photo:hover{
+
+transform:scale(1.06) rotate(0deg);
+
+}
+
+.photo img{
+
+width:100%;
+
+height:320px;
+
+object-fit:cover;
+
+border-radius:8px;
+
+margin-bottom:15px;
+
+}
+
+.photo span{
+
+display:block;
+
+font-family:'Caveat',cursive;
+
+font-size:28px;
+
+padding:10px;
+
+}
+
+/* ===========================
+   REASONS
+=========================== */
+
+#reasonBox{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(12px);
+
+padding:40px;
+
+border-radius:25px;
+
+width:90%;
+
+max-width:700px;
+
+min-height:180px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:34px;
+
+font-weight:600;
+
+margin-bottom:40px;
+
+box-shadow:0 20px 40px rgba(0,0,0,.3);
+
+}
+
+/* ===========================
+   QUIZ
+=========================== */
+
+.quiz{
+
+background:rgba(255,255,255,.08);
+
+padding:30px;
+
+border-radius:25px;
+
+width:90%;
+
+max-width:650px;
+
+margin-bottom:40px;
+
+backdrop-filter:blur(10px);
+
+}
+
+.quiz h3{
+
+margin-bottom:20px;
+
+font-size:30px;
+
+}
+
+.quiz button{
+
+display:block;
+
+width:100%;
+
+margin:15px auto;
+
+}
+
+/* ===========================
+   LETTER
+=========================== */
+
+#letterText{
+
+background:white;
+
+color:#111827;
+
+padding:45px;
+
+border-radius:20px;
+
+width:90%;
+
+max-width:800px;
+
+font-size:22px;
+
+line-height:2;
+
+font-family:'Caveat',cursive;
+
+box-shadow:0 20px 40px rgba(0,0,0,.4);
+
+margin-bottom:40px;
+
+min-height:320px;
+
+}
+
+/* ===========================
+   GIFT
+=========================== */
+
+.final{
+
+background:linear-gradient(180deg,#000814,#001d3d,#003566);
+
+}
+
+#giftBox{
+
+width:220px;
+
+height:220px;
+
+background:#38bdf8;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:30px;
+
+font-weight:bold;
+
+border-radius:25px;
+
+cursor:pointer;
+
+transition:.4s;
+
+margin:40px;
+
+box-shadow:0 25px 50px rgba(56,189,248,.45);
+
+}
+
+#giftBox:hover{
+
+transform:scale(1.08);
+
+}
+
+#ending{
+
+font-size:40px;
+
+color:#7dd3fc;
+
+margin-top:40px;
+
+line-height:1.6;
+
+opacity:0;
+
+transition:1s;
+
+}
+
+/* ===========================
+   FLOATING HEARTS
+=========================== */
+
+.heart{
+
+position:fixed;
+
+bottom:-50px;
+
+animation:floatUp linear forwards;
+
+pointer-events:none;
+
+z-index:999;
+
+}
+
+@keyframes floatUp{
+
+0%{
+
+transform:translateY(0);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+opacity:0;
+
+}
+
+}
+
+/* ===========================
+   FADE
+=========================== */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:50px;
+
+}
+
+.hero h2{
+
+font-size:30px;
+
+}
+
+.page h1{
+
+font-size:40px;
+
+}
+
+.page p{
+
+font-size:18px;
+
+}
+
+.page img{
+
+width:220px;
+
+}
+
+.photo img{
+
+height:250px;
+
+}
+
+#reasonBox{
+
+font-size:24px;
+
+}
+
+#letterText{
+
+font-size:18px;
+
+padding:30px;
+
+}
+
+#giftBox{
+
+width:170px;
+
+height:170px;
+
+font-size:24px;
+
+}
+
+#ending{
+
+font-size:28px;
+
+}
+
+}

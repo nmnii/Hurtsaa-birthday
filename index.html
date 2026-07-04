@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<div id="passwordPage">
+
+<div class="glass">
+
+<h3>💙 This gift is only for one person 💙</h3>
+
+<h1>Happy Birthday</h1>
+
+<h2>Hurtsaa ❤️</h2>
+
+<input
+id="password"
+type="password"
+placeholder="Enter Password">
+
+<button onclick="checkPassword()">
+
+Open My Gift 🎁
+
+</button>
+
+<p id="wrong"></p>
+
+<p class="hint">
+
+Hint 💡
+
+<br>
+
+It's my birthday.
+
+</p>
+
+</div>
+
+</div>
+
+<div id="website">
+
+<section class="hero">
+
+<h1>
+
+Happy Birthday
+
+</h1>
+
+<h2>
+
+Hurtsaa ❤️
+
+</h2>
+
+<p id="typing"></p>
+
+<button onclick="scrollToSection('baby')">
+
+Start Our Story →
+
+</button>
+
+</section>
+
+<section id="baby" class="page">
+
+<h1>👶 Once upon a time...</h1>
+
+<img src="images/baby.jpg">
+
+<p>
+
+A tiny little boy entered this world.
+
+Nobody knew...
+
+that one day
+
+he would become
+
+my favorite person.
+
+💙
+
+</p>
+
+<button onclick="scrollToSection('scrapbook')">
+
+Continue ❤️
+
+</button>
+
+</section>
+
+<section id="scrapbook" class="page">
+
+<h1>
+
+📖 Our Little Scrapbook
+
+</h1>
+
+<div class="photos">
+
+<div class="photo">
+
+<img src="images/photo1.jpg">
+
+<span>
+
+My favorite sleepy person ❤️
+
+</span>
+
+</div>
+
+<div class="photo">
+
+<img src="images/photo2.jpg">
+
+<span>
+
+Even brushing your teeth is adorable 😂
+
+</span>
+
+</div>
+
+<div class="photo">
+
+<img src="images/photo3.jpg">
+
+<span>
+
+Strong eyebrows... but still my baby 💪
+
+</span>
+
+</div>
+
+<div class="photo">
+
+<img src="images/photo4.jpg">
+
+<span>
+
+Every FaceTime call makes my day.
+
+</span>
+
+</div>
+
+<div class="photo">
+
+<img src="images/photo5.jpg">
+
+<span>
+
+You're too cute.
+
+🥹
+
+</span>
+
+</div>
+
+</div>
+
+<button onclick="scrollToSection('reasons')">
+
+Next ❤️
+
+</button>
+
+</section>
+
+<section id="reasons" class="page">
+
+<h1>
+
+50 Reasons I Love You
+
+</h1>
+
+<div id="reasonBox"></div>
+
+<button onclick="scrollToSection('quiz')">
+
+Continue 💙
+
+</button>
+
+</section>
+
+<section id="quiz" class="page">
+
+<h1>
+
+Little Quiz 😂
+
+</h1>
+
+<div class="quiz">
+
+<h3>
+
+Who loves you the most?
+
+</h3>
+
+<button onclick="correct()">
+
+Gunj ❤️
+
+</button>
+
+<button onclick="wrong()">
+
+Friends
+
+</button>
+
+<button onclick="wrong()">
+
+Nobody
+
+</button>
+
+</div>
+
+<div class="quiz">
+
+<h3>
+
+Who is the cutest?
+
+</h3>
+
+<button onclick="correct()">
+
+Me
+
+</button>
+
+<button onclick="correct()">
+
+Me
+
+</button>
+
+<button onclick="correct()">
+
+Me
+
+</button>
+
+</div>
+
+<button onclick="scrollToSection('letter')">
+
+Continue ❤️
+
+</button>
+
+</section>
+
+<section id="letter" class="page">
+
+<h1>
+
+💌
+
+</h1>
+
+<div id="letterText">
+
+</div>
+
+<button onclick="scrollToSection('gift')">
+
+Open Your Gift 🎁
+
+</button>
+
+</section>
+
+<section id="gift" class="page final">
+
+<h1>
+
+🎁
+
+</h1>
+
+<div id="giftBox">
+
+Click Me
+
+</div>
+
+<h2 id="ending">
+
+</h2>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
